@@ -27,7 +27,7 @@ Full Stack Developer | AI / GenAI Engineer | DSA Enthusiast
 ## 👨‍💻 About Me
 👋 Hello!
 
-I'm an enthusiastic Computer Science student at IIIT Bhagalpur, passionate about building scalable and high-performance applications. My expertise lies in Full-Stack Development using React, Next.js, Node.js, and Express.js. I'm also exploring Generative AI, LLMs, and RAG. I'm proficient in C++, Java, JavaScript, and Python, and enjoy solving DSA problems. Continuously learning and building innovative projects, I'm excited to connect with like-minded developers and work on impactful projects.
+I'm an enthusiastic Computer Science student at IIIT Bhagalpur, passionate about building scalable and high-performance applications. My expertise lies in Full-Stack Development using React, Next.js, Node.js, and Express.js. I'm also exploring Generative AI, LLMs, and RAG. I'm proficient in C++, JavaScript, and Python, and enjoy solving DSA problems. Continuously learning and building innovative projects, I'm excited to connect with like-minded developers and work on impactful projects.
 
 ---
 
