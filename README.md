@@ -25,24 +25,9 @@ Full Stack Developer | AI / GenAI Engineer | DSA Enthusiast
 ---
 
 ## 👨‍💻 About Me
+👋 Hello!
 
-🎓 Computer Science & Engineering student at **IIIT Bhagalpur**
-
-💻 **Full Stack Developer** focused on building scalable and production-ready web applications.
-
-🤖 Exploring **Generative AI, LLMs, RAG, LangChain and Gemini API**.
-
-⚙️ Interested in **backend engineering, system design, APIs, databases and scalable architectures**.
-
-🧠 Strong foundation in **Data Structures, Algorithms, OOP, DBMS, Operating Systems and Computer Networks**.
-
-🔥 Solved **400+ DSA problems on LeetCode** with a peak contest rating of **1516**.
-
-🚀 Currently building projects that combine **Full Stack Development + AI**.
-
-📍 Bhagalpur, Bihar, India
-
-📫 Reach me at **[rahul.230101096@iiitbh.ac.in](mailto:rahul.230101096@iiitbh.ac.in)**
+I'm an enthusiastic Computer Science student at IIIT Bhagalpur, passionate about building scalable and high-performance applications. My expertise lies in Full-Stack Development using React, Next.js, Node.js, and Express.js. I'm also exploring Generative AI, LLMs, and RAG. I'm proficient in C++, Java, JavaScript, and Python, and enjoy solving DSA problems. Continuously learning and building innovative projects, I'm excited to connect with like-minded developers and work on impactful projects.
 
 ---
 
