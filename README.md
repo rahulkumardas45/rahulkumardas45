@@ -14,9 +14,6 @@ Full Stack Developer | AI / GenAI Engineer | DSA Enthusiast
   <a href="https://linkedin.com/in/rahul-kumar-19aa8b2b1">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://x.com/KumarRahul97669">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
   <a href="mailto:rahul.230101096@iiitbh.ac.in">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
