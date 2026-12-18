@@ -131,9 +131,9 @@ I'm interested in opportunities and collaborations around:
 ---
 
 <p align="center">
-  <b>💻 Build • 🤖 Learn • 🧠 Solve • 🚀 Grow</b>
+  <b>Build • Learn • Solve • Contribute</b>
 </p>
 
 <p align="center">
-  <i>Always learning. Always building.</i>
+  Always learning, building and improving.
 </p>
